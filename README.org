@@ -611,3 +611,7 @@ heading, when it has one.
 * Tests
 
 : emacs --batch -Q -L . -l test/org-upwell-test.el -f ert-run-tests-batch-and-exit
+
+* License
+
+GPL-3.0-or-later.  See =LICENSE=.
